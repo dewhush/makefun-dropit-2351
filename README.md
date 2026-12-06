@@ -13,7 +13,7 @@ Character count: 111 (1..280 required, single line, no newline).
 ## Run
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
+MAKEFUN_OUTPUT_DIR=./out node main.ts
 ```
 
 Prints the line and its code-point length, validates 1..280 and no newlines, then writes `entry.txt` into the output directory (default `/output`). Node 22+/24, stdlib only, no dependencies.
